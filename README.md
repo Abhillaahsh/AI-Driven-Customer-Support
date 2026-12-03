@@ -20,18 +20,6 @@ The engineering architecture of this system directly addresses the core operatio
 ### Prerequisites
 *   Python 3.9 or higher
 
-### Local System Setup
-1. Clone your active repository workspace:
-   ```bash
-   git clone https://github.com
-   cd AI-Driven-Customer-Support
-   ```
-
-2. Run the analytics and agent simulation:
-   ```bash
-   python app.py
-   ```
-
 ## 🏗️ Technical Stack & Tooling
 *   **Core Engineering:** Python 3.x (Multi-threading, Lock management)
 *   **Data & Warehouse:** SQLite Relational Ecosystem, SQL Transaction Handling
